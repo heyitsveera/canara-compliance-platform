@@ -1,0 +1,39 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic
+pydantic-settings
+
+# Document Processing
+PyMuPDF
+pdfplumber
+python-docx
+openpyxl
+Pillow
+
+# AI / LLM
+langchain
+langchain-community
+langgraph
+ollama
+chromadb
+
+# Data
+pandas
+numpy>=1.26.4
+faker
+
+# PDF Generation
+reportlab
+fpdf2
+
+# Utilities
+python-dateutil
+httpx
+celery
+redis
